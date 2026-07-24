@@ -39,7 +39,7 @@ button, input, textarea { font: inherit; }
   align-items: center;
   justify-content: space-between;
 }
-.brand img { width: 165px; height: auto; }
+.brand img, .brand-logo { width: 165px; height: auto; display: block; }
 .main-nav { display: flex; gap: 28px; align-items: center; }
 .main-nav a {
   color: #fff;
@@ -339,7 +339,7 @@ textarea { resize: vertical; }
   grid-template-columns: 1.5fr 1fr 1fr;
   gap: 50px;
 }
-.footer-brand img { width: 170px; margin-bottom: 20px; }
+.footer-brand img, .footer-brand .brand-logo { width: 170px; height: auto; margin-bottom: 20px; display: block; }
 .footer-grid strong { display: block; margin-bottom: 12px; color: var(--gold); }
 .footer-grid a, .footer-grid span {
   display: block;
@@ -381,7 +381,7 @@ textarea { resize: vertical; }
 @media (max-width: 620px) {
   .container { width: min(100% - 28px, 1140px); }
   .nav-wrap { min-height: 70px; }
-  .brand img { width: 140px; }
+  .brand img, .brand-logo { width: 140px; }
   .main-nav { top: 70px; }
   .hero { min-height: 690px; }
   .hero-content { padding: 90px 0 70px; }
